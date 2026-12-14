@@ -1,0 +1,10 @@
+{
+  "independent_method": "Integer dynamic program versus rational greedy unit allocator",
+  "budgets_checked": 627,
+  "extrema_checked": 1254,
+  "witness_allocations_checked": 1254,
+  "small_exhaustive_fixtures": 4,
+  "source_question_sum": 626,
+  "response_category_sum": 549,
+  "passed": true
+}

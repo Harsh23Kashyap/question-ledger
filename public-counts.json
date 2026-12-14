@@ -1,0 +1,189 @@
+{
+  "paper": "https://arxiv.org/abs/2602.13469v1",
+  "pdf_sha256": "af3c8fd85c7bd06fe9e97f880b5fa75b9824f7e3eee86961247517b9f73d5539",
+  "table3_physical_page": 14,
+  "participants": [
+    {
+      "pid": 20,
+      "questions": 65,
+      "conversations": 46
+    },
+    {
+      "pid": 8,
+      "questions": 35,
+      "conversations": 35
+    },
+    {
+      "pid": 2,
+      "questions": 54,
+      "conversations": 30
+    },
+    {
+      "pid": 11,
+      "questions": 38,
+      "conversations": 26
+    },
+    {
+      "pid": 15,
+      "questions": 46,
+      "conversations": 26
+    },
+    {
+      "pid": 4,
+      "questions": 46,
+      "conversations": 25
+    },
+    {
+      "pid": 6,
+      "questions": 32,
+      "conversations": 23
+    },
+    {
+      "pid": 13,
+      "questions": 55,
+      "conversations": 23
+    },
+    {
+      "pid": 12,
+      "questions": 27,
+      "conversations": 20
+    },
+    {
+      "pid": 9,
+      "questions": 32,
+      "conversations": 19
+    },
+    {
+      "pid": 18,
+      "questions": 31,
+      "conversations": 19
+    },
+    {
+      "pid": 19,
+      "questions": 35,
+      "conversations": 18
+    },
+    {
+      "pid": 7,
+      "questions": 45,
+      "conversations": 13
+    },
+    {
+      "pid": 10,
+      "questions": 19,
+      "conversations": 11
+    },
+    {
+      "pid": 16,
+      "questions": 12,
+      "conversations": 11
+    },
+    {
+      "pid": 5,
+      "questions": 8,
+      "conversations": 8
+    },
+    {
+      "pid": 14,
+      "questions": 12,
+      "conversations": 8
+    },
+    {
+      "pid": 17,
+      "questions": 12,
+      "conversations": 6
+    },
+    {
+      "pid": 1,
+      "questions": 16,
+      "conversations": 4
+    },
+    {
+      "pid": 3,
+      "questions": 6,
+      "conversations": 4
+    }
+  ],
+  "response_counts_section5_4_physical_pages15_16": {
+    "answerable": 549,
+    "correct": 311,
+    "partially_correct": 35,
+    "partially_incorrect": 43,
+    "incorrect": 79,
+    "abstained": 59,
+    "ignored": 4,
+    "api_failure": 18
+  },
+  "table2_physical_page8": {
+    "complete": [
+      4,
+      28,
+      8,
+      37,
+      7,
+      21,
+      14,
+      29,
+      23,
+      10,
+      28,
+      25,
+      32,
+      9,
+      41,
+      15,
+      24,
+      19,
+      22,
+      45
+    ],
+    "incomplete": [
+      1,
+      7,
+      0,
+      5,
+      1,
+      4,
+      0,
+      33,
+      10,
+      12,
+      8,
+      2,
+      1,
+      1,
+      6,
+      3,
+      2,
+      2,
+      8,
+      4
+    ]
+  },
+  "source_conflicts": [
+    {
+      "source": "Table2",
+      "complete": 441,
+      "incomplete": 110,
+      "total": 551
+    },
+    {
+      "source": "Section4.4 prose",
+      "complete": 446,
+      "incomplete": 105,
+      "total": 551
+    },
+    {
+      "source": "Section5.4",
+      "correct": 311,
+      "answerable": 549
+    },
+    {
+      "source": "Section6.2",
+      "correct": 331,
+      "answerable": 549,
+      "reported_percent": 56.6
+    }
+  ],
+  "transcription_status": "Tables2/3 and response prose on physical15/16 visually checked; all1433paperlines read. Conflicts retained without resolving author intent. No participant-specific error counts available."
+}

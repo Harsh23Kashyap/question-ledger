@@ -1,0 +1,10 @@
+{
+  "download": "question-ledger-122-custom.json",
+  "sum": 122,
+  "exact_mean": [
+    7681,
+    70200
+  ],
+  "reported_mean": 0.10941595441595442,
+  "passed": true
+}

@@ -1,0 +1,17 @@
+# Question Ledger — prospective analysis
+
+Question: how much does a pooled count tell us about an equally weighted participant summary when participant-specific response labels are unavailable?
+
+The actual source is the public CHI2026 VisionPal paper, not invented participant diaries. Its Table3 gives each of20 participants' number of questions (sum626). Section5.4 gives122 responses containing false information among549 answerable questions. No released participant-specific answerable/error allocation has been acquired. Original551 diaries, initial-description scores, trust and satisfaction have different denominators and are not pooled into this analysis.
+
+Primary estimand: the equally weighted mean, across all20 participants, of **documented false-containing responses divided by all questions each asked**. Letq_i be Table3 questions, x_i an unknown integer documented-error count. Constraints0≤x_i≤q_i, sumx_i=122. This is not the paper's answerable-question error rate and not a participant accuracy rate:77 unanswerable questions have unreported correctness. All626 remain the denominator by design, clearly named.
+
+Primary outputs: exact sharp minimum/maximum of mean_i(x_i/q_i) over the feasible integer allocations, with explicit extremizing witnesses. They are identification bounds, not confidence intervals or observed participant outcomes. Pooled122/626 and original122/549 reported beside them. No target benefit threshold or significance claim.
+
+Secondary: the finite identification envelope for budgetsE=0..626, for mathematical inspection only. E=122 is the observed aggregate. Other budgets are counterfactual inputs, never new measurements. Exact constraints use only margins, so allocations need not match any unavailable diary labels; they are compatibility witnesses under these margins. There are549 answerable slots and77 other slots; for each E=122 witness one can assign at leastx_i answerable slots and then distribute the remaining427 answerable slots within capacities, proving aggregate compatibility. This does not recover per-participant answerability or any within-conversation sequence.
+
+Implementation: rational arithmetic with Fraction. Greedy unit allocation by1/q_i yields extrema for a fixed total; deterministic PID tie-break. Independent checker uses a different dynamic program over participant counts and budget and compares every bound for E=0..626, plus witness capacities/sums, and all626 unit changes. Independent small exhaustive fixtures cover tied capacities, zero/full budgets and one-person cases. No model calls, participant recruitment or private data. These are exact finite outputs; bootstrap resampling is inappropriate for unidentified allocations and will not be used.
+
+Source conflicts in Table2/prose and correct311/331 remain in an audit disclosure. They do not alter the frozen Table3 question vector or122=43+79 error count. Physical pages15/16 visually verified before freezing. Inputs, script/checker and this protocol frozen in Git before execution of extrema. Analysis remains unrun until then.
+
+Application: accessible case/denominator desk shows margins, source pages, observed pooled rate, compatible unequal allocations and a personal review/export memo. Distinguish source data, derived sharp bounds and user counterfactuals. No claim to improve the model, reproduce raw diaries, establish accessibility benefit or assess clinical/food/navigation safety.
